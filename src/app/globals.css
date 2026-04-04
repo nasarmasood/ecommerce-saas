@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Primary Colors */
+  --color-primary: #5AC8B8;
+  --color-primary-light: #7DDDD0;
+  --color-primary-dark: #4AA89A;
+
+  /* Accent Colors */
+  --color-accent: #96BF48;
+  --color-accent-purple: #7856FF;
+  --color-accent-blue: #0080FF;
+
+  /* Background Colors */
+  --color-background: #FFFFFF;
+  --color-background-muted: #F6F6F7;
+  --color-background-dark: #1A1A1A;
+
+  /* Text Colors */
+  --color-text: #1A1A1A;
+  --color-text-muted: #6B7177;
+  --color-text-light: #FFFFFF;
+
+  /* Border Colors */
+  --color-border: #E3E3E3;
+  --color-border-light: #F0F0F0;
+
+  /* Status Colors */
+  --color-success: #96BF48;
+  --color-error: #D72C0D;
+  --color-warning: #FFC453;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .gradient-hero {
+    background: linear-gradient(to bottom, var(--color-primary), #FFFFFF);
+  }
+}
