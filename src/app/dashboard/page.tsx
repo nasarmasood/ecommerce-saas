@@ -1,19 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import AddProductModal from "@/components/dashboard/AddProductModal";
-import ProductList from "@/components/dashboard/ProductList";
-
-export interface Product {
-  id: string;
-  name: string;
-  description: string;
-  price: number;
-  stock: number;
-  category: string;
-  image?: string;
-  status: "active" | "draft" | "archived";
-}
+import StatCard from "@/components/dashboard/cards/StatCard";
 
 export default function DashboardOverview() {
   return (
@@ -52,32 +40,6 @@ export default function DashboardOverview() {
           ))}
         </div>
       </div>
-    </div>
-  );
-}
-
-function StatCard({
-  title,
-  value,
-  change,
-  positive,
-}: {
-  title: string;
-  value: string;
-  change: string;
-  positive: boolean;
-}) {
-  return (
-    <div className="bg-white rounded-xl shadow-card p-6">
-      <p className="text-sm text-muted-foreground mb-1">{title}</p>
-      <p className="text-2xl font-bold text-foreground mb-2">{value}</p>
-      <span
-        className={`text-sm font-medium ${
-          positive ? "text-status-success" : "text-status-error"
-        }`}
-      >
-        {change} from last month
-      </span>
     </div>
   );
 }

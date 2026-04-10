@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import CustomerTable from "@/components/dashboard/CustomerTable";
+import CustomerTable from "@/components/dashboard/tables/CustomerTable";
 
 interface Customer {
   id: string;

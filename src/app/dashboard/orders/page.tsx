@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import OrderTable from "@/components/dashboard/OrderTable";
+import OrderTable from "@/components/dashboard/tables/OrderTable";
 
 interface Order {
   id: string;

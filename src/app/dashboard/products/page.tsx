@@ -1,9 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import AddProductModal from "@/components/dashboard/AddProductModal";
-import DeleteConfirmationModal from "@/components/dashboard/DeleteConfirmationModal";
-import ProductTable from "@/components/dashboard/ProductTable";
+import AddProductModal from "@/components/dashboard/modals/AddProductModal";
+import DeleteConfirmationModal from "@/components/dashboard/modals/DeleteConfirmationModal";
+import ProductTable from "@/components/dashboard/tables/ProductTable";
 import type { Product } from "@/types/product";
 
 const initialProducts: Product[] = [
